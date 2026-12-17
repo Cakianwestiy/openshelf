@@ -162,3 +162,10 @@ All materials are shared for learning reference.
 Please respect copyright of original works.
 Open an issue if you find invalid content.
 ⭐ Thanks for your support.
+
+
+## About This Project
+This is a personal side project built in spare time.
+There is no official support or SLA.
+Maintenance happens when free time is available.
+⭐ Star if you enjoy it.
