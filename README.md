@@ -155,3 +155,10 @@ App names, descriptions and artwork in the catalog belong to their projects.
 | High (prod broken) | 4 hours |
 | Medium (feature broken) | 1 business day |
 | Low (question) | 3 business days |
+
+
+## Usage Notes
+All materials are shared for learning reference.
+Please respect copyright of original works.
+Open an issue if you find invalid content.
+⭐ Thanks for your support.
